@@ -1,0 +1,96 @@
+.student-container {
+    background-color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.student-container h1 {
+    color: #666;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.student-wrapper {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.form-box {
+    flex: 1;
+    min-width: 300px;
+    background: linear-gradient(135deg, #f0f8ff 0%, #faf0ff 100%);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e0e7ff;
+    box-shadow: 0 2px 8px rgba(63, 81, 181, 0.08);
+}
+
+.form-box h2 {
+    color: #4a5fb8;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.info-box {
+    flex: 1;
+    min-width: 300px;
+    border: 1px solid #e0f5e3;
+    padding: 25px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f9fff9 0%, #f5fdf5 100%);
+    box-shadow: 0 2px 8px rgba(56, 142, 60, 0.08);
+}
+
+.info-box h2 {
+    color: #000000;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.info-box p {
+    margin: 12px 0;
+    font-size: 15px;
+    color: #000000;
+}
+
+.info-box strong {
+    color: #000000;
+    font-weight: 600;
+}
+
+.form-box .MuiTextField-root {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.form-box .MuiOutlinedInput-root {
+    background-color: white;
+    border-radius: 5px;
+}
+
+.form-box .MuiOutlinedInput-input {
+    color: #333;
+}
+
+.form-box button {
+    background-color: #5dade2 !important;
+    padding: 10px 25px !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    margin-top: 20px !important;
+    transition: all 0.3s ease !important;
+    width: 100% !important;
+}
+
+.form-box button:hover {
+    background-color: #3498db !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(93, 173, 226, 0.3) !important;
+}
+
