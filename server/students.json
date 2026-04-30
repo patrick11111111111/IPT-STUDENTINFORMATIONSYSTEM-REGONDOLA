@@ -1,0 +1,26 @@
+[
+  {
+    "idNumber": "123",
+    "firstName": "qwe",
+    "middleName": "qwe",
+    "lastName": "wqe",
+    "course": "it",
+    "year": "4"
+  },
+  {
+    "idNumber": "39340220",
+    "firstName": "Patrick",
+    "middleName": "",
+    "lastName": "Pang",
+    "course": "BSIT",
+    "year": "4"
+  },
+  {
+    "idNumber": "12345",
+    "firstName": "wew",
+    "middleName": "ew",
+    "lastName": "qwe",
+    "course": "BSIT",
+    "year": "4"
+  }
+]
